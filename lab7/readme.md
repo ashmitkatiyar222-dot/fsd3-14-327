@@ -35,3 +35,5 @@ any components include style
 3. Inline CSS (in this method we use two curly bracket with style attribut all the CSS property must be single word for example ```text-align``` become textAlign)
 
 APP.JSX SHOULD BE MINIMUM CODE 
+
+by default button in html is submit button

@@ -15,18 +15,19 @@
 
 // export default fruits    
 
- const product=[
-{title: "Apple", price: 120, quantity: 10, rating: 5},
-{title: "Mango", price: 150, quantity: 10, rating: 4.5},
-{title: "Orange", price: 80, quantity: 10, rating: 4},
-{title: "Strawberry", price: 200, quantity: 10, rating: 4.5},
-{title: "Banana", price: 60, quantity: 10, rating: 4}
-];
+ const products = [
+    {title: "Cabbage" , id: 1, isFruit: false},
+     {title: "Apple" , id: 1, isFruit: true},
+     {title: "Banana" , id: 1, isFruit: true},
+     {title: "Potato" , id: 1, isFruit: false},
+]
 
-const ListItems=product.map((item)=>{
-    return <li>{item.title}</li>;
-}
-);
+
+const ListItems=products.map((item)=>{
+    return <li key={item.id} style={{ color: item.isFruit ? 'green' : 'brown' }}>
+        {item.title}
+    </li>;
+});
 
 
 
