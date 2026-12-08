@@ -3,6 +3,8 @@
 
 
 
+
+
 // function HELLO(args) {
 //   return (
 //     <>
@@ -126,13 +128,52 @@
 // the tag must be closed
 // component first character must be capital
 
-import BookList from "./components/BookList";
+// import BookList from "./components/BookList";
 
-export default function App() {
-  return (
+import { useState } from "react";
+
+// function App() {
+//    const [counter,setCounter]=useState(0)
+
+//   function handleclick(){
+//     setCounter(counter+1)
+//     console.log(counter)
+//   }
+//   function decrement(){
+//     setCounter(counter-1)
+//     console.log(counter)
+//   }
+//   function zero(){
+//     setCounter(counter*0)
+
+//   }
+ 
+//   return (
+//     <>
+//       <h1>Hello React</h1>
+//       {/* <BookList /> */}
+//       <h2>Counter:{counter}</h2>
+//       <button onClick={handleclick} style={{margin:"3px"}}>increase</button>
+//       <button onClick={zero} style={{margin:"3px"}}>zero</button>
+//       <button onClick={()=>setCounter(counter+1)} style={{margin:"3px"}}>decrease</button>
+//     </>
+//   );
+// }
+
+import Mycomponent from "./mycomponent";
+
+function App(){
+   const[count,setCount]=useState(0)
+  return(
+   
     <>
-      <h1>Hello React</h1>
-      <BookList />
+
+    <Mycomponent/>
+
+
     </>
-  );
+  )
 }
+
+export default App;
+
