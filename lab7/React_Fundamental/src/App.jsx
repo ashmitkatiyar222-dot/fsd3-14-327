@@ -160,7 +160,9 @@ import { useState } from "react";
 //   );
 // }
 
-import Mycomponent from "./mycomponent";
+import { Mycomponent, Decrement }  from "./mycomponent";
+import Products from "./components/products.jsx";
+
 
 function App(){
    const[count,setCount]=useState(0)
@@ -168,7 +170,9 @@ function App(){
    
     <>
 
-    <Mycomponent/>
+    {/* <Mycomponent/>
+    <Decrement/> */}
+    <Products/>
 
 
     </>
