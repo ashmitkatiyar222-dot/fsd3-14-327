@@ -1,0 +1,34 @@
+## graphql
+-a query language
+-alternative of REST api
+
+## problems of restapi 
+
+-overfetvhing 
+underfetching
+-uses different apis for different data
+
+## GraphQL have three points
+-query
+-mutation->INSERT,UPDATE,DELETE
+-subscription-.REAL TIME DATABASE UPDATES
+
+
+## schema: structure of data(record)
+```
+type student{
+    id:ID
+    name:String
+    email:String
+
+}
+```
+## types
+-Int,Float,Boolean,ID
+
+## Resolvers
+
+javascript functions responsible for providing the data
+reqursted by graph ql 
+
+```
